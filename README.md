@@ -1,8 +1,10 @@
-# ESPHome climate for 40-bit Carrier remotes
+![The infrared signal for cool, 24 degrees, auto fan, split into its five bytes](docs/hero.png)
 
-Controls an air conditioner that uses a 40-bit Carrier infrared protocol, from Home Assistant, with an ESP32 and an IR LED.
+# Carrier air conditioner for ESPHome
 
-I decoded the protocol by capturing the original remote, because sending recorded button codes only gave me one fixed setting per button. This component builds every command itself, so you get a proper thermostat card.
+**Control a Carrier air conditioner from Home Assistant, using a small ESP32 board and an infrared LED.** The picture shows the actual signal for "cool, 24 °C, auto fan, on".
+
+I worked out this language by recording the original remote. Replaying recorded buttons only gave me fixed settings, so this component builds every command itself and you get a full thermostat.
 
 - **Modes:** auto, cool, heat, dry, fan only
 - **Temperature:** 18–30 °C in 1 °C steps
